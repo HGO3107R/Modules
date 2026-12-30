@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "HGO-KiCAD_Library") (type "KiCad") (uri "/Users/user/Documents/KiCad_Libraries/HGO-KiCAD_Library.pretty") (options "") (descr ""))
+)
